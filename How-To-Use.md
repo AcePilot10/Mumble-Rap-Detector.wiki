@@ -1,0 +1,1 @@
+To use the application, you must have two songs. One should be a benchmark rap song to compare the mumble rap song to. The other should be the mumble rap song you would like to compare. Next, you put in the information required for both songs. Then all you have to do is click the 'Calculate' button and wait for your results!
